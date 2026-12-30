@@ -1,0 +1,8 @@
+Ekhon gaan: Love Story x Golden Brown (Piano Cover), file: background-song.mp3
+
+Gaan bodlate:
+1. Notun gaan-er mp3 file ta ei assets folder-e rakho.
+2. File-er naam dao:  background-song.mp3  (puronota-r jaygay)
+3. index.html kholo, ekbar click ba tap korlei gaan bajbe.
+
+Chobi, caption, diary-r lekha ar shesh message bodlate config.js file ta Notepad diye kholo.
